@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b16;
+    color: white;
+}
+
+header {
+    background: #15152a;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+h2 {
+    color: #a78bfa;
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p, .about p {
+    color: #c4c4d4;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #a78bfa;
+    box-shadow: 0 0 30px #7c3aed;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    margin-top: 20px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+.about {
+    background: #15152a;
+    text-align: center;
+}
+
+.about p {
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #17172b;
+    border: 1px solid #30304c;
+    border-radius: 15px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+    box-shadow: 0 0 20px #7c3aed55;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c4c4d4;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.tag {
+    display: inline-block;
+    background: #292044;
+    color: #c4b5fd;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.card .btn {
+    font-size: 13px;
+    padding: 10px 18px;
+}
+
+.dark-section {
+    background: #15152a;
+}
+
+.media-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.media-card video,
+.media-card audio {
+    width: 100%;
+    margin: 15px 0;
+}
+
+.contact {
+    text-align: center;
+    background: #15152a;
+}
+
+.contact p {
+    color: #c4c4d4;
+    margin: 12px;
+}
+
+footer {
+    text-align: center;
+    background: #080812;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .profile {
+        width: 200px;
+        height: 200px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MyPortfolio.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#activities">Activities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<section class="hero" id="home">
+
+    <div>
+        <h1>Hello, I'm <span>Your Name</span></h1>
+
+        <h3>Information Technology Student</h3>
+
+        <p>
+            Welcome to my personal portfolio!
+            I am an IT student who enjoys learning
+            programming, creating websites, and
+            exploring different technologies.
+            This portfolio showcases my activities,
+            skills, and learning experiences.
+        </p>
+
+        <a href="#activities" class="btn">
+            Explore My Activities
+        </a>
+
+        <a href="https://github.com/jedoyyy/IT10Web"
+           target="_blank" class="btn">
+            My GitHub
+        </a>
+    </div>
+
+    <img class="profile"
+         src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/jade.jpg"
+         alt="Profile Photo">
+
+</section>
+
+
+<section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        I am an Information Technology student
+        interested in web development and computer
+        programming. Throughout my learning journey,
+        I have practiced HTML, CSS, and JavaScript
+        by creating different webpages and coding
+        activities. These activities help me improve
+        my creativity, problem-solving skills,
+        and knowledge of web technologies.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>
+                Creating webpage structures using
+                headings, paragraphs, forms, links,
+                images, and input elements.
+            </p>
+            <span class="tag">HTML5</span>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>
+                Styling webpages with colors,
+                backgrounds, borders, margins,
+                padding, and hover effects.
+            </p>
+            <span class="tag">CSS3</span>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>
+                Practicing basic JavaScript syntax,
+                scripts, functions, and interactive
+                webpage elements.
+            </p>
+            <span class="tag">JavaScript</span>
+        </div>
+
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>
+                Creating simple website layouts
+                and designing user interfaces.
+            </p>
+            <span class="tag">Web Development</span>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="dark-section" id="activities">
+
+    <h2>My Activities & Outputs</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>01. Activity 1</h3>
+            <p>
+                A basic HTML login page with input
+                fields, buttons, hyperlinks, and images.
+            </p>
+            <span class="tag">HTML</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/activity1.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>02. CSS Demo</h3>
+            <p>
+                CSS styling exercise using selectors,
+                colors, backgrounds, borders,
+                spacing, and hover effects.
+            </p>
+            <span class="tag">CSS</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/cssdemo.css">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>03. Facebook Design</h3>
+            <p>
+                A Facebook-inspired login interface
+                using HTML and CSS.
+            </p>
+            <span class="tag">HTML + CSS</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/facebook.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>04. Facebook Design 2</h3>
+            <p>
+                Another version of a Facebook-style
+                login webpage design.
+            </p>
+            <span class="tag">HTML + CSS</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/facebook2.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>05. Hello World</h3>
+            <p>
+                An HTML practice file for exploring
+                basic webpage elements.
+            </p>
+            <span class="tag">HTML</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/hellow.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>06. JavaScript Sample</h3>
+            <p>
+                A practice webpage for learning
+                how JavaScript works with HTML.
+            </p>
+            <span class="tag">JavaScript</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/jssample.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>07. JavaScript File</h3>
+            <p>
+                A separate JavaScript file used
+                for coding and programming practice.
+            </p>
+            <span class="tag">JavaScript</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/jssample.js">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>08. New File</h3>
+            <p>
+                An additional HTML practice activity
+                for developing webpage structures.
+            </p>
+            <span class="tag">HTML</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/newfile.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>09. Practice HTML</h3>
+            <p>
+                A webpage exercise for practicing
+                HTML elements and page layouts.
+            </p>
+            <span class="tag">HTML</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/practice.html">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>10. JavaScript Sample 2</h3>
+            <p>
+                Another JavaScript file for practicing
+                basic programming concepts.
+            </p>
+            <span class="tag">JavaScript</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/sample.js">
+               View Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>11. Secret HTML</h3>
+            <p>
+                An additional HTML activity
+                included in my GitHub repository.
+            </p>
+            <span class="tag">HTML</span><br>
+            <a class="btn" target="_blank"
+               href="https://github.com/jedoyyy/IT10Web/blob/master/secret.html">
+               View Code
+            </a>
+        </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:35px;">
+        <a class="btn"
+           href="https://github.com/jedoyyy/IT10Web"
+           target="_blank">
+           View All Activities on GitHub
+        </a>
+    </div>
+
+</section>
+
+<!-- IMAGE GALLERY -->
+<section id="gallery">
+
+    <h2>My Media Gallery</h2>
+
+    <div class="grid">
+
+        <div class="card media-card">
+            <h3>Activity Image</h3>
+            <img src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/activity1.jpg"
+                 alt="Activity Image">
+            <p>Image included in my HTML activities.</p>
+        </div>
+
+        <div class="card media-card">
+            <h3>Image Output 2</h3>
+            <img src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/haa.webp"
+                 alt="Image Output">
+            <p>Image file from my repository.</p>
+        </div>
+
+        <div class="card media-card">
+            <h3>My Profile Image</h3>
+            <img src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/jade.jpg"
+                 alt="My Photo">
+            <p>Personal image from my repository.</p>
+        </div>
+
+        <div class="card media-card">
+            <h3>Image Output 3</h3>
+            <img src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/jid1.png"
+                 alt="Image Output">
+            <p>Image asset used in my HTML practice.</p>
+        </div>
+
+        <div class="card media-card">
+            <h3>My Audio</h3>
+            <audio controls>
+                <source src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/audiojade.mp3"
+                        type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+            <p>Audio file included in my repository.</p>
+        </div>
+
+        <div class="card media-card">
+            <h3>My Video</h3>
+            <video controls>
+                <source src="https://raw.githubusercontent.com/jedoyyy/IT10Web/master/jadevideo.mp4"
+                        type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <p>Video file included in my repository.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GITHUB -->
+<section class="contact" id="contact">
+
+    <h2>Connect With Me</h2>
+
+    <p>Thank you for visiting my personal portfolio!</p>
+    <p>GitHub: jedoyyy</p>
+    <p>Repository: IT10Web</p>
+    <p>Location: Philippines</p>
+
+    <a class="btn"
+       href="https://github.com/jedoyyy/IT10Web"
+       target="_blank">
+       Visit My GitHub
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 My Personal Portfolio</p>
+    <p>Designed by Your Name | IT Student</p>
+</footer>
+
+</body>
+</html>

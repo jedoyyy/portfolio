@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORTFOLIO®</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="hero">
+    <nav>
+      <div class="logo">PORTFOLIO<span>®</span></div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      <button class="btn" id="talkBtn">Let's Talk</button>
+    </nav>
+
+    <main>
+      <div>
+        <div class="tag">MY PORTFOLIO — 2026</div>
+        <h1>Make it hold,<br>then make it <span>clear.</span></h1>
+        <p>Patrick Ryan M. Sepulveda — IT student, web builds, and clean visuals.</p>
+        <a href="#life" class="btn" id="exploreBtn" style="display:inline-block;text-decoration:none;">Explore My Life ↓</a>
+      </div>
+      <div class="stage" id="stage">
+        <div class="blob" id="blob"></div>
+        <div class="arch" id="arch">
+          <img src="me.jpg" alt="Me" onerror="this.remove();this.parentElement.textContent='YOUR PHOTO';" />
+        </div>
+      </div>
+    </main>
+
+    <footer><span>Click to explore my life ↓</span></footer>
+  </section>
+
+  <section id="life" class="life">
+    <div class="tag blue">MOMENTS &amp; MILESTONES</div>
+    <h2>5 Moments &amp; <span>Milestones</span></h2>
+    <div class="grid">
+      <div class="card" data-title="01 — Ride to the Waves" data-desc="Beach road trip moment, peaceful surf waves and clear skies.">
+        <img src="1.jpg" alt="Beach Ride" />
+        <div class="info"><span>01</span><h3>Ride to the Waves</h3></div>
+      </div>
+      <div class="card" data-title="02 — System Defended" data-desc="Mission accomplished! After all the grind.">
+        <img src="2.jpg" alt="System Defended" />
+        <div class="info"><span>02</span><h3>System Defended</h3></div>
+      </div>
+      <div class="card" data-title="03 — Family &amp; Circle of Friends" data-desc="First time standing as a godfather, a quiet, meaningful milestone with the family and circle of friends.">
+        <img src="3.jpg" alt="Family and Friends" />
+        <div class="info"><span>03</span><h3>Family &amp; Circle of Friends</h3></div>
+      </div>
+      <div class="card" data-title="04 — Earned Together" data-desc="2nd Place in Entrepreneurship — earned through grit, pitch prep, and teamwork.">
+        <img src="4.jpg" alt="Certificates and Medals" />
+        <div class="info"><span>04</span><h3>Earned Together</h3></div>
+      </div>
+      <div class="card" data-title="05 — River Boodle &amp; Friends" data-desc="Banana leaves, river stones, and the best kind of reset.">
+        <img src="5.jpg" alt="River Hangout" />
+        <div class="info"><span>05</span><h3>River Boodle &amp; Friends</h3></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="about" class="about">
+    <div class="about-wrap">
+      <div class="about-left">
+        <div class="tag">ABOUT ME</div>
+        <h2>Who I <span>Am</span></h2>
+        <p class="bio">
+          I'm Patrick—mostly known as Piar or Arpi. I'm an IT student from Digos City, but outside of coding and school, I'm pretty simple. I love playing games, going on long rides, and taking time to rest and unwind in nature. It's how I recharge and keep things balanced.
+        </p>
+      </div>
+
+      <div class="about-info">
+        <div class="row"><span>Full Name</span><strong>Patrick Ryan M. Sepulveda</strong></div>
+        <div class="row"><span>Age</span><strong>22 years old</strong></div>
+        <div class="row"><span>Location</span><strong>Malita, Davao Occidental</strong></div>
+        <div class="row"><span>Course</span><strong>BS Information Technology</strong></div>
+        <div class="row"><span>Interests</span><strong>Gaming, Long Rides, Nature &amp; Unwinding</strong></div>
+        <div class="row"><span>Email</span><strong>sepulvedapatrick30@gmail.com</strong></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="life line-top">
+    <div class="tag blue">SELECTED WORK</div>
+    <h2>My <span>Projects</span></h2>
+    <div class="grid">
+      <div class="card" data-title="01 — Petmalu Inventory Management System" data-desc="Staff workspace for inventory, expiration tracking, sales processing, branch operations, and offline mode.">
+        <div class="thumb"><img src="project1.jpg" alt="Petmalu Inventory Management System" onerror="this.remove();" />PROJECT 1</div>
+        <div class="info"><span>01 — WEB / XAMPP</span><h3>Petmalu Management System</h3><p>Inventory, expiration tracking, sales, branch ops, and offline mode.</p></div>
+      </div>
+      
+      <div class="card" data-title="02 — Personal Editorial Portfolio" data-desc="Dark-and-warm portfolio with lightbox.">
+        <div class="thumb"><img src="project3.jpg" alt="Portfolio" onerror="this.remove();" />PROJECT 2</div>
+        <div class="info"><span>02 — PORTFOLIO</span><h3>Personal Editorial Portfolio</h3><p>Dark-and-warm portfolio with lightbox.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" id="modal">
+    <div class="box">
+      <button id="closeBtn">✕</button>
+      <img id="mImg" src="" alt="" />
+      <h3 id="mTitle"></h3>
+      <p id="mDesc"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
